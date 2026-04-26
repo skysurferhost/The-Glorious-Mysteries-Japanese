@@ -161,7 +161,7 @@ var APP_DATA = {
     },
     {
       "id": "3-4-c-cha-tri-cho-c-b-ln-tri",
-      "name": "四、聖母の被昇天",
+      "name": "四、マリアは身も心も天にあげられる",
       "levels": [
         {
           "tileSize": 256,
@@ -209,7 +209,7 @@ var APP_DATA = {
         {
           "yaw": 0.2414294338391887,
           "pitch": -0.5338737219185532,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">聖母の被昇天</span><o:p></o:p></p>",
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 115%;\">マリアは身も心も天にあげられる</span><o:p></o:p></p>",
           "text": "<p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">そこで、マリアは言った。／「私の魂は主を崇め私の霊は救い主である神を喜びたたえます。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">この卑しい仕え女に／目を留めてくださったからです。／今から後、いつの世の人も／私を幸いな者と言うでしょう。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">力ある方が／私に大いなることをしてくださったからです。／その御名は聖であり</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">その慈しみは代々限りなく／主を畏れる者に及びます。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">主は御腕をもって力を振るい／思い上がる者を追い散らし</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">権力ある者をその座から引き降ろし／低い者を高く上げ</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">飢えた人を良い物で満たし／富める者を何も持たせずに追い払い</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">慈しみを忘れず／その僕イスラエルを助けてくださいました。私たちの先祖に語られたとおり／アブラハムとその子孫に対してとこしえに。」<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 16pt; line-height: 150%;\">(ルカ 1:46–55)</div>"
         }
       ]
